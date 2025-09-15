@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+  <head><title>My Portfolio</title></head>
+  <body>
+    <h1>My Projects</h1>
+    {% for p in projects %}
+      <h2>{{ p.title }}</h2>
+      <p>{{ p.description }}</p>
+      <a href="{{ p.link }}" target="_blank">View</a>
+    {% endfor %}
+  </body>
+</html>
